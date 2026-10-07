@@ -27,3 +27,5 @@ Grain Sorter Project is a classic Mechatronics Engineering project that primaril
 
 • Involved Components: The "Brain of the system" (Arduino firmware logic).
 • Role in Project: Responsible for writing the control logic (embedded code) that takes inputs from the color sensor, calculates delays, and precisely times the movements of the servo flap.
+
+
