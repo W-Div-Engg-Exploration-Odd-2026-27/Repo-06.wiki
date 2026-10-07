@@ -52,6 +52,20 @@ Q13. What makes the project economical?
 Answer:
 Using simple components such as an Arduino, colour sensor, servo motor, basic mechanical parts, and locally available materials can reduce the overall cost.
 
+Requirement                                                             Type
+Machine should sort grains automatically                                Functional   
+Machine should separate good and defective grains                       Functional
+Machine should detect the selected sorting characteristic               Functional
+Grain flow should be controlled                                         Functional
+Sorted grains should be collected separately                            Functional
+Machine should be simple to operate                                     User requirement
+Machine should be compact                                               Physical requirement
+Machine should be affordable                                            Cost requirement
+Machine should minimize grain damage                                    Performance requirement
+Machine should have acceptable sorting accuracy                         Performance requirement
+Machine should use low-voltage components                               Safety requirement
+Machine should be easy to maintain                                      User requirement
+
 Version 1.1:
 The objective of the grain sorter project is to design and develop a simple automated system that can classify grains based on size, color, shape, and quality. The system aims to achieve high sorting accuracy and good processing capacity while minimizing cost, energy consumption, grain damage, and sorting errors.
 
