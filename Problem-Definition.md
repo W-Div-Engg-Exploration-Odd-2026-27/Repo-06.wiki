@@ -1,3 +1,7 @@
+Need Statement: Grain Sorter
+
+Question 1. 
+
 Version 1.1:
 The objective of the grain sorter project is to design and develop a simple automated system that can classify grains based on size, color, shape, and quality. The system aims to achieve high sorting accuracy and good processing capacity while minimizing cost, energy consumption, grain damage, and sorting errors.
 
