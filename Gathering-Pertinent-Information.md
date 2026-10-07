@@ -29,3 +29,7 @@ Grain Sorter Project is a classic Mechatronics Engineering project that primaril
 • Role in Project: Responsible for writing the control logic (embedded code) that takes inputs from the color sensor, calculates delays, and precisely times the movements of the servo flap.
 
 
+Name : Akshat Pawar.
+
+Prtinent information link : [Skysorter Grain Sorter Catalog](https://skysorter.com/grain-sorter/).
+
