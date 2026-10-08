@@ -82,7 +82,7 @@ PUGH CHART
   </tr>
 </table>
 
-
+CLIENT TO DESIGNER PERSPECTIVES
 
 | Functions from Client Perspective | Functions from Designer perspective |
 | :--- | :--- |
@@ -109,71 +109,10 @@ PUGH CHART
 | Avoid any incomplete sorting cycles | |
 
 
-  <tr>
-    <td>Sorting Accuracy</td>
-    <td>0</td>
-    <td>-</td>
-    <td>+</td>
-    <td>-</td>
-  </tr>
 
-  <tr>
-    <td>Simplicity</td>
-    <td>0</td>
-    <td>+</td>
-    <td>-</td>
-    <td>+</td>
-  </tr>
 
-  <tr>
-    <td>Processing Speed</td>
-    <td>0</td>
-    <td>-</td>
-    <td>+</td>
-    <td>0</td>
-  </tr>
 
-  <tr>
-    <td>Ease of Construction</td>
-    <td>0</td>
-    <td>+</td>
-    <td>-</td>
-    <td>+</td>
-  </tr>
-
-  <tr>
-    <td>Automation</td>
-    <td>0</td>
-    <td>-</td>
-    <td>+</td>
-    <td>-</td>
-  </tr>
-
-  <tr>
-    <td>Maintenance</td>
-    <td>0</td>
-    <td>+</td>
-    <td>-</td>
-    <td>+</td>
-  </tr>
-
-  <tr>
-    <th>Positive (+)</th>
-    <th>0</th>
-    <th>4</th>
-    <th>2</th>
-    <th>4</th>
-  </tr>
-
-  <tr>
-    <th>Negative (-)</th>
-    <th>0</th>
-    <th>2</th>
-    <th>4</th>
-    <th>2</th>
-  </tr>
-</table>
-
+PROJECT SUMMARY
 
 | Point Number | Title / Phase | Grain Sorter Project Deliverable & Information Summary |
 | :--- | :--- | :--- |
