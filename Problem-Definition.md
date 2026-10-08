@@ -34,19 +34,60 @@ Answer:YES
 Q10. Is the machine safe to operate?
 Answer:YES
 
-1. Requirement                                                             Type
-2. Machine should sort grains automatically                                Functional   
-3. Machine should separate good and defective grains                       Functional
-4. Machine should detect the selected sorting characteristic               Functional
-5. Grain flow should be controlled                                         Functional
-6. Sorted grains should be collected separately                            Functional
-7. Machine should be simple to operate                                     User requirement
-8. Machine should be compact                                               Physical requirement
-9. Machine should be affordable                                            Cost requirement
-10. Machine should minimize grain damage                                   Performance requirement
-11. Machine should have acceptable sorting accuracy                        Performance requirement
-12. Machine should use low-voltage components                              Safety requirement
-13. Machine should be easy to maintain                                     User requirement
+<table>
+  <tr>
+    <th>Requirement</th>
+    <th>Type</th>
+  </tr>
+  <tr>
+    <td>Machine should sort grains automatically</td>
+    <td>Functional</td>
+  </tr>
+  <tr>
+    <td>Machine should separate good and defective grains</td>
+    <td>Functional</td>
+  </tr>
+  <tr>
+    <td>Machine should detect the selected sorting characteristic</td>
+    <td>Functional</td>
+  </tr>
+  <tr>
+    <td>Grain flow should be controlled</td>
+    <td>Functional</td>
+  </tr>
+  <tr>
+    <td>Sorted grains should be collected separately</td>
+    <td>Functional</td>
+  </tr>
+  <tr>
+    <td>Machine should be simple to operate</td>
+    <td>User Requirement</td>
+  </tr>
+  <tr>
+    <td>Machine should be compact</td>
+    <td>Physical Requirement</td>
+  </tr>
+  <tr>
+    <td>Machine should be affordable</td>
+    <td>Cost Requirement</td>
+  </tr>
+  <tr>
+    <td>Machine should minimize grain damage</td>
+    <td>Performance Requirement</td>
+  </tr>
+  <tr>
+    <td>Machine should have acceptable sorting accuracy</td>
+    <td>Performance Requirement</td>
+  </tr>
+  <tr>
+    <td>Machine should use low-voltage components</td>
+    <td>Safety Requirement</td>
+  </tr>
+  <tr>
+    <td>Machine should be easy to maintain</td>
+    <td>User Requirement</td>
+  </tr>
+</table>
 
 Version 1.1:
 The objective of the grain sorter project is to design and develop a simple automated system that can classify grains based on size, color, shape, and quality. The system aims to achieve high sorting accuracy and good processing capacity while minimizing cost, energy consumption, grain damage, and sorting errors.
