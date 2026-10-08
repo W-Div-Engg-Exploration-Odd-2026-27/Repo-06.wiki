@@ -1,5 +1,7 @@
 Need Statement: Grain Sorter
 
+__**Question And Answers**__
+
 Q1. What is the purpose of grain sorting?
 Answer:
 The purpose of grain sorting is to separate grains according to characteristics such as size, color, shape, and quality and to remove defective or unwanted grains.
