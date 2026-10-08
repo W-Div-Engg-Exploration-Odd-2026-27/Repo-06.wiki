@@ -5,56 +5,34 @@ Need Statement: Grain Sorter
 __**Question And Answers**__
 
 Q1. What is the purpose of grain sorting?
-Answer:
-The purpose of grain sorting is to separate grains according to characteristics such as size, color, shape, and quality and to remove defective or unwanted grains.
+Answer: To separate grains.
 
-Q2. Why is automation useful in grain sorting?
-Answer:
-Automation can reduce manual effort, improve consistency, and allow grains to be sorted continuously.
+Q2. Which types of grains it sorts?
+Answer:All types of grains.
 
-Q3. What characteristics can be used to classify grains?
-Answer:
-Grains can be classified based on size, color, shape, weight, and physical condition.
+Q3.How much does the sorter costs in total?
+Answer:6000-8000 in rupees.
 
-Q4. Which characteristics are suitable for a basic prototype?
-Answer:
-Size and color are suitable because they can be detected using relatively simple and inexpensive methods.
+Q4.What is the input given to the sorter?
+Answer:An Electrical input
 
-Q5. How can grains be fed into the machine?
-Answer:
-A hopper can be used to store the grains and a chute or gate can control their movement into the sorting section.
+Q5.What is the sorting capacity per hour?
+Answer:2-4kg per hour
 
-Q6. How can the flow of grains be controlled?
-Answer:
-The flow can be controlled using an adjustable opening, slide gate, or flap.
+Q6. what is the main advantage of the sorter?
+Answer:It reduces mannual labour.
 
-Q7. How can the grains be detected?
-Answer:
-A basic color sensor can be used to detect color differences. Size can be controlled or detected using appropriately sized openings or guides.
+Q7.How much power does it consumes?
+Answer:30-50 Watt
 
-Q8. How can the grains be separated?
-Answer:
-A servo motor can operate a flap or gate to direct grains into separate collection containers.
+Q8.How can the machine be turned on and off?
+Answer:By Switch buttons.
 
-Q9. How can the machine make the sorting decision?
-Answer:
-A microcontroller such as an Arduino can compare sensor readings with predefined values and control the sorting mechanism.
+Q9.Is the machine easy to use?
+Answer:YES
 
-Q10. What factors affect sorting accuracy?
-Answer:
-Sensor accuracy, lighting, grain spacing, grain movement, sensor position, and the selected classification limits can affect accuracy.
-
-Q11. How can grain damage be minimized?
-Answer:
-The machine should use smooth surfaces, controlled grain movement, and gentle sorting mechanisms.
-
-Q12. What are the major limitations of the project?
-Answer:
-The prototype has limitations in budget, processing capacity, sensor accuracy, physical size, and sorting speed.
-
-Q13. What makes the project economical?
-Answer:
-Using simple components such as an Arduino, colour sensor, servo motor, basic mechanical parts, and locally available materials can reduce the overall cost.
+Q10. Is the machine safe to operate?
+Answer:YES
 
 1. Requirement                                                             Type
 2. Machine should sort grains automatically                                Functional   
