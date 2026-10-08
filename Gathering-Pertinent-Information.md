@@ -1,4 +1,3 @@
-roll no .8
 ### 2.1 For concept design 1 (For Grain Sorter project)
 
 | Sl. No. | Components or Parts used: Electronics | Components or Parts used: Mechanical | Mechanism / Working Principle Identified | Links |
