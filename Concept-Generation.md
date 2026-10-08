@@ -1,3 +1,7 @@
+
+<img width="827" height="497" alt="Screenshot 2026-10-09 010728" src="https://github.com/user-attachments/assets/21c38f4d-68b2-4cbb-a148-a84234454c7f" />
+<img width="821" height="653" alt="Screenshot 2026-10-09 010821" src="https://github.com/user-attachments/assets/5497f59d-5671-4f72-84c0-6a9878b053ed" />
+<img width="822" height="455" alt="Screenshot 2026-10-09 010922" src="https://github.com/user-attachments/assets/1a6fbd66-3784-43f9-a784-5c4b19cf3d54" />
 ![alt](url)
 4.1 ESTABLISHING FUNCTIONS
 
