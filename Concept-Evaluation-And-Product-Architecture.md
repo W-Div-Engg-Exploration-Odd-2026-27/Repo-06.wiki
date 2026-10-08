@@ -3,6 +3,7 @@ PUGH CHART
 <table>
   <tr>
     <th>Criteria</th>
+    <th>Weight</th>
     <th>Design 1</th>
     <th>Design 2</th>
     <th>Design 3</th>
@@ -11,6 +12,7 @@ PUGH CHART
 
   <tr>
     <td>Cost</td>
+    <td>5</td>
     <td>0</td>
     <td>+</td>
     <td>-</td>
@@ -19,6 +21,7 @@ PUGH CHART
 
   <tr>
     <td>Sorting Accuracy</td>
+    <td>5</td>
     <td>0</td>
     <td>-</td>
     <td>+</td>
@@ -27,6 +30,7 @@ PUGH CHART
 
   <tr>
     <td>Simplicity</td>
+    <td>4</td>
     <td>0</td>
     <td>+</td>
     <td>-</td>
@@ -35,6 +39,7 @@ PUGH CHART
 
   <tr>
     <td>Processing Speed</td>
+    <td>3</td>
     <td>0</td>
     <td>-</td>
     <td>+</td>
@@ -43,6 +48,7 @@ PUGH CHART
 
   <tr>
     <td>Ease of Construction</td>
+    <td>4</td>
     <td>0</td>
     <td>+</td>
     <td>-</td>
@@ -51,6 +57,7 @@ PUGH CHART
 
   <tr>
     <td>Automation</td>
+    <td>3</td>
     <td>0</td>
     <td>-</td>
     <td>+</td>
@@ -59,6 +66,7 @@ PUGH CHART
 
   <tr>
     <td>Maintenance</td>
+    <td>3</td>
     <td>0</td>
     <td>+</td>
     <td>-</td>
@@ -67,6 +75,7 @@ PUGH CHART
 
   <tr>
     <th>Positive (+)</th>
+    <th></th>
     <th>0</th>
     <th>4</th>
     <th>2</th>
@@ -75,6 +84,7 @@ PUGH CHART
 
   <tr>
     <th>Negative (-)</th>
+    <th></th>
     <th>0</th>
     <th>2</th>
     <th>4</th>
