@@ -1,11 +1,12 @@
 PUGH CHART
+
 <table>
   <tr>
     <th>Criteria</th>
-    <th>Design 1<br>Colour + Servo</th>
-    <th>Design 2<br>Sieve</th>
-    <th>Design 3<br>Conveyor + Colour</th>
-    <th>Design 4<br>Mechanical Gate</th>
+    <th>Design 1</th>
+    <th>Design 2</th>
+    <th>Design 3</th>
+    <th>Design 4</th>
   </tr>
 
   <tr>
@@ -80,7 +81,6 @@ PUGH CHART
     <th>2</th>
   </tr>
 </table>
-
 
 
 
