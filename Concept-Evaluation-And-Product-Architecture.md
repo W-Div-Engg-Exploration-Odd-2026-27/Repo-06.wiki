@@ -95,17 +95,3 @@ PUGH CHART
 
 
 
-| Client Objectives (Criteria) | Design 1 (Baseline) | Design 2 | Design 3 | Design 4 |
-| :--- | :---: | :---: | :---: | :---: |
-| **High Sorting Accuracy** | **DATUM** | + | + | + |
-| **Operational Safety** | **DATUM** | + | + | + |
-| **Low Cost / Affordability** | **DATUM** | - | - | - |
-| **Portability & Compactness** | **DATUM** | - | - | S |
-| **Use of Standard Parts** | **DATUM** | - | - | S |
-| **Ease of Operation** | **DATUM** | - | + | + |
-| **Total Plus (+)** | 0 | 2 | 3 | 4 |
-| **Total Minus (-)** | 0 | 4 | 3 | 1 |
-| **Total Same (S)** | 5 | 0 | 0 | 2 |
-| **Net Score** | **0** | **-2** | **0** | **+3** |
-| **Rank** | **3** | **4** | **2** | **1** |
-| **Decision** | **Reject** | **Reject** | **Modify** | **Develop** |
