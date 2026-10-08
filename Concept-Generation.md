@@ -1,4 +1,4 @@
-
+![alt](url)
 4.1 ESTABLISHING FUNCTIONS
 
 Feed grain:
@@ -75,3 +75,10 @@ Concept Designs
 | **19** | Display quality results | Seven-segment display<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | OLED screen module<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | PC monitor display<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | RGB Indicator lights<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
 | **20** | Trigger alerts | Piezo buzzer<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Flashing red LED<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | System shutdown<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Push notification<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
 
+
+
+
+
+
+
+|
