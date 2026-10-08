@@ -13,7 +13,7 @@ PUGH CHART
   <tr>
     <td>Cost</td>
     <td>5</td>
-    <td>0</td>
+    <td>datum</td>
     <td>+</td>
     <td>-</td>
     <td>+</td>
@@ -22,7 +22,7 @@ PUGH CHART
   <tr>
     <td>Sorting Accuracy</td>
     <td>5</td>
-    <td>0</td>
+    <td>datum</td>
     <td>-</td>
     <td>+</td>
     <td>-</td>
@@ -31,7 +31,7 @@ PUGH CHART
   <tr>
     <td>Simplicity</td>
     <td>4</td>
-    <td>0</td>
+    <td>datum</td>
     <td>+</td>
     <td>-</td>
     <td>+</td>
@@ -40,7 +40,7 @@ PUGH CHART
   <tr>
     <td>Processing Speed</td>
     <td>3</td>
-    <td>0</td>
+    <td>datum</td>
     <td>-</td>
     <td>+</td>
     <td>0</td>
@@ -49,7 +49,7 @@ PUGH CHART
   <tr>
     <td>Ease of Construction</td>
     <td>4</td>
-    <td>0</td>
+    <td>datum</td>
     <td>+</td>
     <td>-</td>
     <td>+</td>
@@ -58,7 +58,7 @@ PUGH CHART
   <tr>
     <td>Automation</td>
     <td>3</td>
-    <td>0</td>
+    <td>datum</td>
     <td>-</td>
     <td>+</td>
     <td>-</td>
@@ -67,7 +67,7 @@ PUGH CHART
   <tr>
     <td>Maintenance</td>
     <td>3</td>
-    <td>0</td>
+    <td>datum</td>
     <td>+</td>
     <td>-</td>
     <td>+</td>
