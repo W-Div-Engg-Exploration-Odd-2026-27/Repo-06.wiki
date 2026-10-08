@@ -1,36 +1,36 @@
 4.1 ESTABLISHING FUNCTIONS
 
-Feed grain
+Feed grain:
 
 Receive grain
 Control flow rate
 Spread grain
 
-Detect grain
+Detect grain:
 
 Detect colour
 Detect size
 Detect defects
 
-Classify grain
+Classify grain:
 
 Compare with standards
 Identify acceptable grain
 Identify defective grain
 
-Separate grain
+Separate grain:
 
 Activate sorting mechanism
 Remove defective grain
 Direct good grain
 
-Collect
+Collect:
 
 Collect good grain
 Collect rejected grain
 Prevent mixing
 
-Monitor
+Monitor:
 
 Adjust settings
 Monitor operation
