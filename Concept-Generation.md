@@ -1,9 +1,10 @@
+<img width="1222" height="645" alt="image" src="https://github.com/user-attachments/assets/04bfd7a8-605b-4e9b-9dec-6f5e8f949f15" />
+<img width="1226" height="605" alt="image" src="https://github.com/user-attachments/assets/a94ad526-2676-4ad4-819b-5c0f8c4809ca" />
 
-<img width="827" height="497" alt="Screenshot 2026-10-09 010728" src="https://github.com/user-attachments/assets/21c38f4d-68b2-4cbb-a148-a84234454c7f" />
-<img width="821" height="653" alt="Screenshot 2026-10-09 010821" src="https://github.com/user-attachments/assets/5497f59d-5671-4f72-84c0-6a9878b053ed" />
-<img width="822" height="455" alt="Screenshot 2026-10-09 010922" src="https://github.com/user-attachments/assets/1a6fbd66-3784-43f9-a784-5c4b19cf3d54" />
-![alt](url)
-4.1 ESTABLISHING FUNCTIONS
+<br>  
+
+
+# ESTABLISHING FUNCTIONS
 
 Feed grain:
 
@@ -42,10 +43,12 @@ Monitor operation
 Display results
 Give alerts
 
-Function Tree
+
+
+# Function Tree
 <img width="1280" height="853" alt="function tree" src="https://github.com/user-attachments/assets/67b4a710-11e3-47da-813c-c5a6bcf6281f" />
 
-Concept Designs
+# Concept Designs
 
 <img width="1119" height="351" alt="WhatsApp Image 2026-10-08 at 3 24 37 PM" src="https://github.com/user-attachments/assets/b07254aa-d058-4044-bac0-401bfaf9c674" />
 
