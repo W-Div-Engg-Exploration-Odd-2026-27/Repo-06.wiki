@@ -50,6 +50,9 @@ Give alerts
 
 <img width="1218" height="237" alt="image" src="https://github.com/user-attachments/assets/ca375968-81f8-4196-a2f3-2bd6df4f24df" />
 
+# Final Concept
+
+
 
 
 
@@ -90,3 +93,5 @@ Give alerts
 
 
 
+
+<img width="1280" height="894" alt="grain sorter 2" src="https://github.com/user-attachments/assets/5f9cc3ac-7831-47fa-b450-cc572fba73be" />
