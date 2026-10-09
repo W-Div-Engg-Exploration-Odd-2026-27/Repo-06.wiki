@@ -1,5 +1,3 @@
-<img width="1222" height="645" alt="image" src="https://github.com/user-attachments/assets/04bfd7a8-605b-4e9b-9dec-6f5e8f949f15" />
-<img width="1226" height="605" alt="image" src="https://github.com/user-attachments/assets/a94ad526-2676-4ad4-819b-5c0f8c4809ca" />
 
 <br>  
 
@@ -56,33 +54,37 @@ Give alerts
 
 
 
-
+# Morphological Chart 1
 
 
 | Serial No. | Subfunction | Means 1 | Means 2 | Means 3 | Means 4 |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **1** | Receive grain / separate into single line | **Slanted wooden channel (C1)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **Plastic funnel (C2)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **V-groove cardboard slide (C3)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Vibrating tray<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **2** | Control flow rate / check grain size/colour | **LDR light sensor (C1)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **TCS3200 colour sensor (C2)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **IR proximity sensor (C3)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **Webcam / phone camera (C4)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **3** | Spread grain into single layer / Process & control logic | **Arduino Uno (C1)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **Arduino Nano (C2)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **Raspberry Pi Pico (C3)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **ESP32 (C4)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **4** | Capture images / Power the system | **9V Battery (C1)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **5V Power bank (C2)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **12V DC Adapter (C3)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **USB cable from PC (C4)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **5** | Detect colour differences / Push/Redirect bad grains | **SG90 Micro servo motor (C1)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **Small DC motor fan (C2)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **Stepper motor arm (C3)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | **Small 5V solenoid (C4)**<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **6** | Sieve | Circular mesh sieve<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Vibrating screen mesh<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Perforated plate<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Linear slot screen<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **7** | Detect foreign materials/defects | Optical sensor array<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Laser scanner<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | High-res camera<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Infrared imaging<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **8** | Compare with quality standards | RGB thresholding<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Pixels/area comparison<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Microcontroller logic<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Machine learning model<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **9** | Separate acceptable grain | Gravity drop chute<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Air jet blast<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Diverter flap<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Mechanical gates<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **10** | Identify defective grain | Signal spike trigger<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Color code grouping<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Coordinate logging<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Flagging system<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **11** | Activate gates | Solenoid pulse<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Servo rotation<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Relay switch<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Pneumatic valve<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **12** | Remove defective grain | Sweeper arm<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Vacuum suction<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Trapdoor drop<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Deflector plate<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **13** | Direct good grain | Centralized chute<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Flat conveyor<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Flap guide<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Funnel collector<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **14** | Collect sorted grain | Removable bin<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Collection drawer<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Conveyor discharge<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Storage hopper<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **15** | Collect rejected material | Waste bin<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Separate tray<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Rejection bag<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Scrap chute<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **16** | Prevent cross-contamination | Physical dividers<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Enclosed chambers<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Smooth non-stick surfaces<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Dust extraction<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **17** | Adjust sorting settings | Potentiometer dial<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Digital UI/App<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Calibration buttons<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Code adjustment<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **18** | Monitor machine | Status LEDs<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | LCD Character display<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Serial monitor output<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Mobile dashboard<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **19** | Display quality results | Seven-segment display<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | OLED screen module<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | PC monitor display<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | RGB Indicator lights<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
-| **20** | Trigger alerts | Piezo buzzer<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Flashing red LED<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | System shutdown<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> | Push notification<br><br><br><br> _[Drop Image Here]_ <br><br><br><br> |
+| **1** | Receive grain / separate into single line | **Slanted wooden channel (C1)** | **Plastic funnel (C2)** | **V-groove cardboard slide (C3)** | Vibrating tray |
+| **2** | Control flow rate / check grain size/colour | **LDR light sensor (C1)** | **TCS3200 colour sensor (C2)** | **IR proximity sensor (C3)** | **Webcam / phone camera (C4)** |
+| **3** | Spread grain into single layer / Process & control logic | **Arduino Uno (C1)** | **Arduino Nano (C2)** | **Raspberry Pi Pico (C3)** | **ESP32 (C4)** |
+| **4** | Capture images / Power the system | **9V Battery (C1)** | **5V Power bank (C2)** | **12V DC Adapter (C3)** | **USB cable from PC (C4)** |
+| **5** | Detect colour differences / Push/Redirect bad grains | **SG90 Micro servo motor (C1)** | **Small DC motor fan (C2)** | **Stepper motor arm (C3)** | **Small 5V solenoid (C4)** |
+| **6** | Sieve | Circular mesh sieve | Vibrating screen mesh | Perforated plate | Linear slot screen |
+| **7** | Detect foreign materials/defects | Optical sensor array | Laser scanner | High-res camera | Infrared imaging |
+| **8** | Compare with quality standards | RGB thresholding | Pixels/area comparison | Microcontroller logic | Machine learning model |
+| **9** | Separate acceptable grain | Gravity drop chute | Air jet blast | Diverter flap | Mechanical gates |
+| **10** | Identify defective grain | Signal spike trigger | Color code grouping | Coordinate logging | Flagging system |
+| **11** | Activate gates | Solenoid pulse | Servo rotation | Relay switch | Pneumatic valve |
+| **12** | Remove defective grain | Sweeper arm | Vacuum suction | Trapdoor drop | Deflector plate |
+| **13** | Direct good grain | Centralized chute | Flat conveyor | Flap guide | Funnel collector |
+| **14** | Collect sorted grain | Removable bin | Collection drawer | Conveyor discharge | Storage hopper |
+| **15** | Collect rejected material | Waste bin | Separate tray | Rejection bag | Scrap chute |
+| **16** | Prevent cross-contamination | Physical dividers | Enclosed chambers | Smooth non-stick surfaces | Dust extraction |
+| **17** | Adjust sorting settings | Potentiometer dial | Digital UI/App | Calibration buttons | Code adjustment |
+| **18** | Monitor machine | Status LEDs | LCD Character display | Serial monitor output | Mobile dashboard |
+| **19** | Display quality results | Seven-segment display | OLED screen module | PC monitor display | RGB Indicator lights |
+| **20** | Trigger alerts | Piezo buzzer | Flashing red LED | System shutdown | Push notification |
 
 
+# Morphological Chart 2
+
+<img width="1222" height="645" alt="image" src="https://github.com/user-attachments/assets/04bfd7a8-605b-4e9b-9dec-6f5e8f949f15" />
+<img width="1226" height="605" alt="image" src="https://github.com/user-attachments/assets/a94ad526-2676-4ad4-819b-5c0f8c4809ca" />
 
 
 
