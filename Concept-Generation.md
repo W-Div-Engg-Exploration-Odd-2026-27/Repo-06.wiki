@@ -50,7 +50,7 @@ Give alerts
 
 # Concept Designs
 
-<img width="1119" height="351" alt="WhatsApp Image 2026-10-08 at 3 24 37 PM" src="https://github.com/user-attachments/assets/b07254aa-d058-4044-bac0-401bfaf9c674" />
+<img width="1218" height="237" alt="image" src="https://github.com/user-attachments/assets/ca375968-81f8-4196-a2f3-2bd6df4f24df" />
 
 
 
