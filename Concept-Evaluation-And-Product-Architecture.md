@@ -12,6 +12,28 @@
 | **Total** | | **24** | **0** | **14** | **8** |
 
 
+### **Design 1 (Image 1):**
+* **Plus Score:** $(7 \times 1) + (6 \times 2) + (7 \times 1) + (9 \times 1) = 32$
+* **Minus Score:** $(8 \times 1) = 8$
+* **Net Score:** $32 - 8 = 24$
+
+**Net Score:** $32 - 8 = 24$
+
+### **Design 2 (Image 3) [DATUM]:** 
+* Baseline reference (0 score).
+
+### **Design 3 (Image 2):**
+* **Plus Score:** $(6 \times 1) + (7 \times 1) + (9 \times 2) = 29$
+* **Minus Score:** $(7 \times 1) + (8 \times 1) = 15$
+* **Net Score:** $29 - 15 = 14$
+
+
+### **Design 4 (Image 4):**
+* **Plus Score:** $(7 \times 1) + (7 \times 1) + (8 \times 2) = 23$
+* **Minus Score:** $(6 \times 1) + (9 \times 1) = 15$
+* **Net Score:** $23 - 15 = 8$
+
+
 # CLIENT TO DESIGNER PERSPECTIVES
 
 | Functions from Client Perspective | Functions from Designer perspective |
