@@ -1,4 +1,4 @@
-PUGH CHART
+# PUGH CHART
 
 <table>
   <tr>
@@ -92,7 +92,7 @@ PUGH CHART
   </tr>
 </table>
 
-CLIENT TO DESIGNER PERSPECTIVES
+# CLIENT TO DESIGNER PERSPECTIVES
 
 | Functions from Client Perspective | Functions from Designer perspective |
 | :--- | :--- |
@@ -122,7 +122,7 @@ CLIENT TO DESIGNER PERSPECTIVES
 
 
 
-PROJECT SUMMARY
+# PROJECT SUMMARY
 
 | Point Number | Title / Phase | Grain Sorter Project Deliverable & Information Summary |
 | :--- | :--- | :--- |
