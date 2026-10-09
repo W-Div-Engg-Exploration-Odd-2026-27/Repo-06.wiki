@@ -1,96 +1,16 @@
 # PUGH CHART
 
-<table>
-  <tr>
-    <th>Criteria</th>
-    <th>Weight</th>
-    <th>Design 1</th>
-    <th>Design 2</th>
-    <th>Design 3</th>
-    <th>Design 4</th>
-  </tr>
+| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Safety** | 9 | + | DATUM | - | + |
+| **Ease of Use** | 7 | ++ | DATUM | + | - |
+| **Probability** | 5 | + | DATUM | + | + |
+| **Use of standard** | 6 | + | DATUM | ++ | - |
+| **Cost** | 6 | + | DATUM | - | ++ |
+| **Score(+)** | | 32 | | 29 | 23 |
+| **Score (-)** | | 8 | | 15 | 15 |
+| **Total** | | **24** | **0** | **14** | **8** |
 
-  <tr>
-    <td>Cost</td>
-    <td>5</td>
-    <td>datum</td>
-    <td>+</td>
-    <td>-</td>
-    <td>+</td>
-  </tr>
-
-  <tr>
-    <td>Sorting Accuracy</td>
-    <td>5</td>
-    <td>datum</td>
-    <td>-</td>
-    <td>+</td>
-    <td>-</td>
-  </tr>
-
-  <tr>
-    <td>Simplicity</td>
-    <td>4</td>
-    <td>datum</td>
-    <td>+</td>
-    <td>-</td>
-    <td>+</td>
-  </tr>
-
-  <tr>
-    <td>Processing Speed</td>
-    <td>3</td>
-    <td>datum</td>
-    <td>-</td>
-    <td>+</td>
-    <td>0</td>
-  </tr>
-
-  <tr>
-    <td>Ease of Construction</td>
-    <td>4</td>
-    <td>datum</td>
-    <td>+</td>
-    <td>-</td>
-    <td>+</td>
-  </tr>
-
-  <tr>
-    <td>Automation</td>
-    <td>3</td>
-    <td>datum</td>
-    <td>-</td>
-    <td>+</td>
-    <td>-</td>
-  </tr>
-
-  <tr>
-    <td>Maintenance</td>
-    <td>3</td>
-    <td>datum</td>
-    <td>+</td>
-    <td>-</td>
-    <td>+</td>
-  </tr>
-
-  <tr>
-    <th>Positive (+)</th>
-    <th></th>
-    <th>0</th>
-    <th>4</th>
-    <th>2</th>
-    <th>4</th>
-  </tr>
-
-  <tr>
-    <th>Negative (-)</th>
-    <th></th>
-    <th>0</th>
-    <th>2</th>
-    <th>4</th>
-    <th>2</th>
-  </tr>
-</table>
 
 # CLIENT TO DESIGNER PERSPECTIVES
 
