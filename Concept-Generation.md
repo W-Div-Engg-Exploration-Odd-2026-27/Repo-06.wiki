@@ -65,7 +65,7 @@ Give alerts
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | **1** | Receive grain / separate into single line | **Slanted wooden channel (C1)** | **Plastic funnel (C2)** | **V-groove cardboard slide (C3)** | Vibrating tray |
 | **2** | Control flow rate / check grain size/colour | **LDR light sensor (C1)** | **TCS3200 colour sensor (C2)** | **IR proximity sensor (C3)** | **Webcam / phone camera (C4)** |
-| **3** | Spread grain into single layer / Process & control logic | **Arduino Uno (C1)** | **Arduino Nano (C2)** | **Raspberry Pi Pico (C3)** | **ESP32 (C4)** |
+| **3** | Spread grain into single layer / Process & control logic | **Arduino Uno (C1)** | **Arduino Nano (C2)** | **Raspberry Pi Pico (C3)** | **PIC Microcontroller (C4)** |
 | **4** | Capture images / Power the system | **9V Battery (C1)** | **5V Power bank (C2)** | **12V DC Adapter (C3)** | **USB cable from PC (C4)** |
 | **5** | Detect colour differences / Push/Redirect bad grains | **SG90 Micro servo motor (C1)** | **Small DC motor fan (C2)** | **Stepper motor arm (C3)** | **Small 5V solenoid (C4)** |
 | **6** | Sieve | Circular mesh sieve | Vibrating screen mesh | Perforated plate | Linear slot screen |
