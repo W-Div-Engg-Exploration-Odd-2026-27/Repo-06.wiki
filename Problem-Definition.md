@@ -17,7 +17,7 @@ Q4.What is the input given to the sorter?
 Answer:An Electrical input
 
 Q5.What is the sorting capacity per hour?
-Answer:2-4kg per hour
+Answer:1-2 tons per hour
 
 Q6. what is the main advantage of the sorter?
 Answer:It reduces mannual labour.
